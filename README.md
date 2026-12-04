@@ -117,6 +117,7 @@ For coding agents, [`skills/evaluate-inmind/SKILL.md`](skills/evaluate-inmind/SK
 ```text
 InMind/
 ├── README.md
+├── LICENSE                    # CC BY 4.0 for original InMind materials
 ├── CITATION.bib               # Ready-to-use BibTeX citation
 ├── CITATION.cff               # GitHub-readable citation metadata
 ├── assets/                    # Paper figures used in the documentation
@@ -148,6 +149,12 @@ The paper is available on arXiv:
 [Abstract](https://arxiv.org/abs/2607.24368) · [PDF](https://arxiv.org/pdf/2607.24368) · [DOI](https://doi.org/10.48550/arXiv.2607.24368)
 
 The manuscript formalizes the retrieval hypothesis behind query-conditioned memory, introduces InMind's paired diagnostic controls, and evaluates representative vector, graph, agentic, and hybrid memory systems.
+
+## License
+
+Original InMind materials in this repository, including the 125-task dataset, are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may reuse, adapt, and redistribute them under the license terms. Please credit InMind and cite the paper below.
+
+The third-party LongMemEval-s background trace is distributed under its [upstream MIT license](evaluation/background/LICENSE.LongMemEval).
 
 ## Citation
 
@@ -182,4 +189,5 @@ The benchmark is intentionally diagnostic and relatively small. Small percentage
 - [x] Citation metadata
 - [ ] Baseline adapters and pinned dependency versions
 - [ ] Paper-aligned aggregate and per-task results
-- [ ] Repository license and archival release
+- [x] Repository license
+- [ ] Archival release

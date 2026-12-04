@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use InMind in your research, please cite the paper below."
 title: "Keep It InMind: Benchmarking the Implicit-Association Blind Spot in Agent Memory"
 type: dataset
+license: CC-BY-4.0
 authors:
   - family-names: Li
     given-names: Ruizhe

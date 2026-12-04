@@ -95,4 +95,6 @@ On macOS, use `shasum -a 256` to recompute hashes if `sha256sum` is unavailable.
 
 All personal facts and dialogues are synthetic. The benchmark includes sensitive scenarios solely to evaluate whether an agent applies remembered constraints. Dataset text should not be presented to users as professional advice.
 
-License information will be added before the formal archival release.
+## License and citation
+
+The InMind dataset is licensed under [CC BY 4.0](../../LICENSE). If you reuse or adapt the dataset, please credit InMind and [cite the paper](../../README.md#citation).
