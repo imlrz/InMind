@@ -44,6 +44,7 @@ This distinction matters: improving storage cannot fix a routing failure, and im
 
 | Property | Value |
 | --- | --- |
+| Version | [1.0.0.0](https://github.com/imlrz/InMind/tree/v1.0.0.0) |
 | Tasks | 125 |
 | Evaluation language | English |
 | Domains | 10 |
@@ -111,6 +112,19 @@ python evaluation/scripts/build_timeline.py \
 The generated timeline places task 155's target user/assistant pair at the end of the ninth background session, followed by 38 complete sessions. The direct and indirect queries remain outside the stored timeline so they can be evaluated independently from the same frozen memory state.
 
 For coding agents, [`skills/evaluate-inmind/SKILL.md`](skills/evaluate-inmind/SKILL.md) provides an executable integration checklist. Give the skill directory to an agent and ask it to evaluate a memory system on InMind.
+
+## Versioning
+
+InMind uses four-part benchmark versions. Git tags identify the exact snapshots used for reported results.
+
+| Position | Increment when | Evaluation impact |
+| --- | --- | --- |
+| First | A new generation of the benchmark introduces substantially new task content. | Run the new benchmark from scratch. |
+| Second | The input to memory construction changes, such as target memory, conversation history, or injection procedure. | Rebuild the affected memory states and rerun their queries. |
+| Third | A direct or indirect query changes and its memory state is reusable. | Reuse the existing memory states and rerun the changed queries. |
+| Fourth | Scoring changes, such as judge prompts, reference answers used only for judging, or score aggregation. | Re-score saved outputs when the scoring inputs are available. |
+
+For a release with multiple changes, increment the leftmost affected position and reset all positions to its right to zero. Describe each change in the release notes so users know which steps to rerun. Documentation and provenance-only edits use the existing benchmark version.
 
 ## Repository layout
 

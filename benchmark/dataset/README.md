@@ -1,5 +1,7 @@
 # Dataset card
 
+Benchmark version **1.0.0.0**. See the [versioning rules](../../README.md#versioning).
+
 ## Files
 
 | File | Records | Description |
